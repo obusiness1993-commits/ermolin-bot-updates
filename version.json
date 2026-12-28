@@ -1,6 +1,6 @@
 {
-  "version": "2.1.0",
-  "notes": "Связка GOLD + РАЗГОН, раздельные базы DEMO/LIVE, фиксированные параметры стратегии",
-  "binary_url": "https://github.com/obusiness1993-commits/ermolin-bot-updates/releases/download/v2.1.0/ermolin-bot",
-  "sha256": "bde210b1b8ed4fd13ee1c67e724b1a5cb97505c70196ec2cc9bd626298795afd"
+  "version": "2.2.0",
+  "binary_url": "https://github.com/obusiness1993-commits/ermolin-bot-updates/releases/download/v2.2.0/ermolin-bot",
+  "sha256": "2af1558f5f945bd05d9b489a66dce7d389a71258b314433490b10e8ba8880cb9",
+  "notes": "Обновление стратегии РАЗГОН (v2.2.0): оптимизированы фиксация прибыли и перевод в безубыток по годовому 1M-бэктесту — выше доходность и ниже просадка. GOLD без изменений."
 }
