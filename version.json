@@ -1,6 +1,6 @@
 {
-  "version": "2.4.0",
-  "notes": "GOLD: переход на всепогодный алгоритм — фильтр ликвидных монет от $50M, усиленный фильтр каскадов от 5%, компас глобального тренда BTC (14D) для работы и на растущем, и на падающем рынке, риск 7% на сделку.",
-  "binary_url": "https://github.com/obusiness1993-commits/ermolin-bot-updates/releases/download/v2.4.0/ermolin-bot",
-  "sha256": "ff8a0bd7e85ad9566e91c2f53d83363a01205d1923a67eb398004415a0332dd7"
+  "version": "2.5.0",
+  "notes": "РАЗГОН: новый всепогодный двусторонний алгоритм по тренду BTC (20D) — на падающем рынке пробои 7D дна (Vol >= $10M, TP -18% + гибрид-трейлинг 6% после -10%, риск 3.5%), на растущем рынке пробои 7D хая на крупных монетах (Vol >= $100M, трейлинг-лесенка Low48h, риск 3.0%), 3 слота. GOLD без изменений.",
+  "binary_url": "https://github.com/obusiness1993-commits/ermolin-bot-updates/releases/download/v2.5.0/ermolin-bot",
+  "sha256": "80bd06169a6f83470cf308983abad7bcab6e97e6b7667402e46e90e9a8def94f"
 }
